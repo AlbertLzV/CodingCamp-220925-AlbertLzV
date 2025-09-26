@@ -7,14 +7,82 @@
 
     <!-- CSS External -->
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
+
 <body>
+    <header class="main-header">
+    <div class="logo" role="img" aria-label="Company Logo"></div>
+    <nav>
+        <ul  class="flex h-[100%] items-center gap-[1px]">
+            <li class="border p-[8px] rounded"><a href="#home">Home</a></li>
+            <li class="border p-[8px] rounded"><a href="#about">About</a></li>
+            <li class="border p-[8px] rounded"><a href="#portofolio">Portfolio</a></li>
+            <li class="border p-[8px] rounded"><a href="#message-us">Message Us</a></li>
+        </ul>
+    </nav>
+    </header>
 
-    <header></header>
+    <hr>
 
-    <main></main>
+    <main>
+        <section id="home" class="h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <h1 class="text-[50px] font-bold">Welcome <span id="username"></span> to My Portfolio</h1>
+            <p class="text-[20px]">Discover my work and projects</p>
+            <a href="#about" class="border p-[10px] rounded bg-blue-500 text-white">Learn More</a>
+        </section>
 
-    <footer></footer>
+        <hr>
+
+        <section id="about" class="h-[100vh] flex flex-col justify-center items-center gap-[20px] bg-gray-100">
+            <h2 class="text-[40px] font-bold">About Me</h2>
+            <p class="text-[18px] max-w-[600px] text-center">I am a results-driven web developer with experience designing and building dynamic, responsive web applications. I specialize in creating accessible, maintainable front-end architectures and collaborate with cross-functional teams to deliver high-quality digital products. My primary skills include HTML, CSS, and JavaScript. I am also familiar with modern frameworks and development tooling. I am committed to best practices in performance, usability, and code quality. For portfolio reviews or collaboration inquiries, please contact me.</p>
+        </section>
+
+        <hr>
+
+        <section id="portofolio" class="h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <h2 class="text-[40px] font-bold">My Portfolio</h2>
+            <div class="grid grid-cols-3 gap-[20px] max-w-[800px]">
+                <div class="border p-[10px] rounded">
+                    <img src="assest/mockup.png" alt="Project 1" class="mb-[50px]">
+                    <h3 class="text-[20px] font-bold">Mockup</h3>
+                    <p class="text-[16px]">A clean and modern mockup design created to showcase portfolio projects with a professional presentation style.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="message-us" class="min-h-[100vh] flex flex-col justify-center items-center gap-[20px]">
+            <h2 class="text-[30px] font-bold">Message Us</h2>
+            <form>
+                <div class="mb-[10px]">
+                    <label for="name" class="block mb-[5px]">Name:</label>
+                    <input type="text" id="name" name="name" class="border p-[8px] rounded w-[300px]" required>
+                </div>
+                <div class="mb-[10px]">
+                    <label for="email" class="block mb-[5px]">Email:</label>
+                    <input type="email" id="email" name="email" class="border p-[8px] rounded w-[300px]" required>
+                </div>
+                <div class="mb-[10px]">
+                    <label for="message" class="block mb-[5px]">Message:</label>
+                    <textarea id="message" name="message" class="border p-[8px] rounded w-[300px] h-[100px]"
+                        required></textarea>
+                </div>
+                <button type="button" onclick="validateForm()"
+                    class="bg-blue-500 text-white p-[10px] rounded hover:bg-blue-600">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="text-center p-[20px] bg-gray-800 text-white">
+            <p>©2025 Albert's Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
 
     <!-- JS External -->
     <script src="js/script.js"></script>

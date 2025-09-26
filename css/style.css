@@ -1,0 +1,14 @@
+.logo{
+    width: 75px;
+    background-color: lightblue;
+    height: 75px;
+    border-radius: 50%;
+    background-image: url(../assest/logo.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.main-header{
+    display: flex;
+    justify-content: space-between;
+}
